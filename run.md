@@ -2,6 +2,7 @@
 ## Description
 the command run is the main command in faketyper. It starts the typing simulation. It also displays the visualistation of the keyboard (currently only English - US, though Czech - CS, Suomi - FI and Russian - RU will be added in 0.4) - can be disabled.
 ## Syntax
+### Full
 run: `run [/k] [/d] [/b] [/w] <speed> <errors> <string> <error characters>` - starts the typing
 * `/k` hides the onscreen keyboard
 * `/d` disables the use of capital letters. Legacy function.
@@ -11,6 +12,8 @@ run: `run [/k] [/d] [/b] [/w] <speed> <errors> <string> <error characters>` - st
 * `<errors>` probability of error appearing in the text, 0-100, 100 for no errors
 * `<string>` the text that will be typed out
 * `<error characters>` list of characters to be replaced by
+### Alias
+`r`
 ## Other
 ### Keyboard layout
 `  1   2   3   4   5   6   7   8   9   0   -   =    
