@@ -2,8 +2,11 @@
 ## Description
 Displays the help dialog
 ## Syntax
+### Full
 `help [/s]`
 * `/s` displays shortened version
+### Alias
+`h`
 ## Other
 ### Contents
 #### Full
