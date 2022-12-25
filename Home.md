@@ -5,3 +5,5 @@ Faketyper is a program that is used to simulate keyboard typing out some text. M
 - [help](https://github.com/lasermtv07/faketyper/wiki/help)
 - [version](https://github.com/lasermtv07/faketyper/wiki/version)
 - [tip](https://github.com/lasermtv07/faketyper/wiki/tip)
+## Other
+https://github.com/lasermtv07/faketyper/wiki/Version-History
