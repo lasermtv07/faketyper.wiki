@@ -5,7 +5,7 @@ Displays the current version + random tip
 ### Full
 `version [/c]`
 * `/c` displays the changelog
-### Alias
+### Alternate name
 `v`
 ## Other
 ### Text (Short only)
