@@ -5,7 +5,7 @@ Displays the help dialog
 ### Full
 `help [/s]`
 * `/s` displays shortened version
-### Alias
+### Alternate name
 `h`
 ## Other
 ### Contents
