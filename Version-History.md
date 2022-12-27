@@ -18,6 +18,7 @@ Version number has two (or three) digits; the first one says if the version is b
 * Allowed linux-style switches writing
 * Added aliases
 * Added the `tip` command
+* First stable linux build
 #### Beta 0.3.1
 * Fixed bad `help`
 * `tip` now gets called automatically when u use `version`
