@@ -7,7 +7,7 @@ Version number has two (or three) digits; the first one says if the version is b
 * Initial upload, basic functionality
 <br/>**Link:** *[Download](https://github.com/lasermtv07/faketyper/releases/tag/beta)*
 #### Beta 0.1.1
-* Fixed a major bug
+* Fixed a major bug (typer.py was struggling writing capital letters - changed function from *keyboard* library)
 * Added `changelog` command
 <br/>**Link:** *[Download](https://github.com/lasermtv07/faketyper/releases/tag/beta_new)*
 ### Beta 0.2
@@ -21,9 +21,10 @@ Version number has two (or three) digits; the first one says if the version is b
 * Allowed linux-style switches writing
 * Added aliases
 * Added the `tip` command
+* Migrated from *keyboard* to *pynput* library (linux compatibility issues)
 * First stable linux build
 <br/>**Link:** *[Download](https://github.com/lasermtv07/faketyper/releases/tag/beta_v0_3)*
-#### Beta 0.3.1
+#### Beta 0.3.1 (Current)
 * Fixed bad `help`
 * `tip` now gets called automatically when u use `version`
 <br/>**Link:** *[Download](https://github.com/lasermtv07/faketyper/releases/tag/beta_v0_3_1)*
