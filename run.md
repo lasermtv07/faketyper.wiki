@@ -12,7 +12,7 @@ run: `run [/k] [/d] [/b] [/w] <speed> <errors> <string> <error characters>` - st
 * `<errors>` probability of error appearing in the text, 0-100, 100 for no errors
 * `<string>` the text that will be typed out
 * `<error characters>` list of characters to be replaced by
-### Alias
+### Alternate name
 `r`
 ## Other
 ### Keyboard layout
