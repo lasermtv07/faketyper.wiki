@@ -4,7 +4,7 @@ Displays a random tip. Gets also called with `version`
 ## Syntax
 ### Full
 `tip`
-### Alias
+### Alternate name
 `t`
 ## Other
 ### All tips (as of 0.3.1)
