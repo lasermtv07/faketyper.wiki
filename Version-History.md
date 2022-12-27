@@ -5,20 +5,25 @@ Version number has two (or three) digits; the first one says if the version is b
 ## Versions
 ### Beta 0.1
 * Initial upload, basic functionality
+<br/>**Link:** *[Download](https://github.com/lasermtv07/faketyper/releases/tag/beta)*
 #### Beta 0.1.1
 * Fixed a major bug
 * Added `changelog` command
+<br/>**Link:** *[Download](https://github.com/lasermtv07/faketyper/releases/tag/beta_new)*
 ### Beta 0.2
 * Updated the CLI
 * Added switches support
 * Removed voluntary arguments' support
 * Removed the `changelog` command, replacing it with `version /c`
+<br/>**Link:** *[Download](https://github.com/lasermtv07/faketyper/releases/tag/beta_v0_2)*
 ### Beta 0.3
 * Readded voluntary arguments
 * Allowed linux-style switches writing
 * Added aliases
 * Added the `tip` command
 * First stable linux build
+<br/>**Link:** *[Download](https://github.com/lasermtv07/faketyper/releases/tag/beta_v0_3)*
 #### Beta 0.3.1
 * Fixed bad `help`
 * `tip` now gets called automatically when u use `version`
+<br/>**Link:** *[Download](https://github.com/lasermtv07/faketyper/releases/tag/beta_v0_3_1)*
